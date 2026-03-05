@@ -11,7 +11,6 @@ I’m a third-year Computer Science student with an AI minor, passionate about m
 ## 🎓 About Me
 - AI/ML Intern at Jio (2025), working on applied machine learning and data-driven problem solving
 - Head of Executives at ACES Club, leading teams and managing technical and organizational initiatives
-- Head of Executives at ACES Club, leading teams and managing technical and organizational initiatives
 
 
 ## 🌐 Connect with me:
