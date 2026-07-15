@@ -1,45 +1,43 @@
-<h1 align="center">Hi 👋 I'm Priyanshi Jhala</h1>
+# Priyanshi Jhala
 
-# 💫 About Me:
-I’m a third-year Computer Science student with an AI minor, passionate about machine learning, backend systems, and building real-world AI-driven applications.
+CS undergrad @ Nirma University (2027) · Building at the intersection of backend systems, mobile, and AI.
 
-## 🚀 What I'm Up To
+---
 
-- Exploring Machine Learning with [scikit-learn](https://scikit-learn.org/)
-- Building Spring Boot applications with PostgreSQL
+## 🔦 2025–26 Highlights
 
-## 🎓 About Me
-- AI/ML Intern at Jio (2025), working on applied machine learning and data-driven problem solving
-- Head of Executives at ACES Club, leading teams and managing technical and organizational initiatives
+- Shipped a production React Native app (iOS/Android) with a 3-stage AI OCR pipeline, offline-first sync architecture, and GDPR compliance at Zestard Technologies
+- Reduced telecom network conflicts by **68%** using a graph-coloring algorithm on production-scale data at JIO Reliance
+- Ranked **top 0.08% globally** on LeetCode Weekly Contest 503 · **top 0.1%** on Codeforces Educational Round 192 · 400+ problems solved
+- Built AutoSRE — an autonomous ops agent that cut CPU saturation by **40%** and reduced MTTR by **60%**
+- Top 5, DevX Track — Hackamined 2026 (48-hour national hackathon, 200+ teams)
 
+---
 
-## 🌐 Connect with me:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/priyanshi-jhala/)
-[![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:priyanshijhala13@gmail.com) 
+## 🛠 Skills
 
+**Languages** · C++, Python, Java, TypeScript, SQL  
+**Mobile & Web** · React Native, React, Node.js, FastAPI, Spring Boot, REST APIs  
+**Data & AI** · PyTorch, scikit-learn, LangGraph, Pandas, OCR pipelines, LLM integration  
+**Databases & Tools** · PostgreSQL, SQLite, MongoDB, Docker, Git, Linux, CI/CD  
 
-# 💻 Tech Stack:
-Languages: 
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![Python](https://img.shields.io/badge/python-%233776AB.svg?style=for-the-badge&logo=python&logoColor=white) 
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=java&logoColor=white) 
-![SQL](https://img.shields.io/badge/sql-%2307405e.svg?style=for-the-badge&logo=postgresql&logoColor=white) 
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) 
-![CSS](https://img.shields.io/badge/css-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) 
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) 
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white) 
+---
 
+## 💼 Experience
 
-Developer Tools: 
-![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
+- **SDE Intern** · Zestard Technologies (May–Jun 2026) · Shipped 15+ production features for CheckMyWarranty (React Native + Supabase)
+- **AI-ML Intern** · JIO, Reliance Industries (Jun–Jul 2025) · Network optimization via graph algorithms on telecom data
 
+---
 
-Libraries/Frameworks: 
-![AWS](https://img.shields.io/badge/AWS-%23232F3E.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) 
-![ReactJS](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) 
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white) 
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-F2F4F9?style=for-the-badge&logo=spring-boot) 
-![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) 
-![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) 
+## 📊 Profiles
 
+[![LeetCode](https://img.shields.io/badge/LeetCode-Top_0.08%25-FFA116?style=flat&logo=leetcode&logoColor=white)](https://leetcode.com/u/priyanshijhala/)
+[![Codeforces](https://img.shields.io/badge/Codeforces-Top_0.1%25-1F8ACB?style=flat&logo=codeforces&logoColor=white)](https://codeforces.com/profile/priyanshijhala)
+
+---
+
+## 📬 Contact
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/priyanshi-jhala/)
+[![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:priyanshijhala13@gmail.com)
